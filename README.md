@@ -1,31 +1,19 @@
 # Sign Language Detection
 
 ## Overview
-A project for detecting sign language gestures, developed and demonstrated in the `Action Detection Refined.ipynb` Jupyter Notebook.
+This project focuses on detecting sign language gestures using machine learning techniques. The implementation is provided in the `Action Detection Refined.ipynb` Jupyter Notebook, which covers data preprocessing, model training, and gesture recognition.
 
 ## Project Structure
-- **Action Detection Refined.ipynb** – Core notebook with preprocessing, model training, and inference workflows.
+- **Action Detection Refined.ipynb** – Jupyter Notebook containing the complete workflow for sign language detection.
 
 ## Technologies Used
 - Python  
 - Jupyter Notebook  
-- (Add specific libraries you used such as OpenCV, TensorFlow, MediaPipe, etc.)
+- OpenCV  
+- TensorFlow / MediaPipe (or other libraries you used)  
 
-## How to Use
-1. Clone the repo:
+## How to Run
+1. Clone the repository:
    ```bash
    git clone https://github.com/MPradeep-08/Sign_Language_Detection.git
    cd Sign_Language_Detection
-Install dependencies (create requirements.txt if needed):
-
-bash
-Copy
-Edit
-pip install -r requirements.txt
-Launch the notebook:
-
-bash
-Copy
-Edit
-jupyter notebook "Action Detection Refined.ipynb"
-Execute cells sequentially to run data processing, model training, and sign detection.
