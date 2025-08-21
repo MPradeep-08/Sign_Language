@@ -18,8 +18,8 @@ This project focuses on detecting sign language gestures using machine learning 
    git clone https://github.com/MPradeep-08/Sign_Language_Detection.git
    cd Sign_Language_Detection
 
-2.Open the notebook:
+ 2.Open the notebook:
 
-   jupyter notebook "Action Detection Refined.ipynb"
+    jupyter notebook "Action Detection Refined.ipynb"
 
-3.Run the cells step by step to preprocess data, train the model, and test sign detection.
+ 3.Run the cells step by step to preprocess data, train the model, and test sign detection.
